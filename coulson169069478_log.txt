@@ -1,0 +1,223 @@
+         i ncrimes age_first_crime  fage12  years_educ  some_crimes  female  years_crime
+0        1      10              11     0.0        10.0          1.0     0.0          0.0
+1        2      13   9 and Younger     0.0         9.0          1.0     0.0          0.0
+2        3      10   9 and Younger     0.0         9.0          1.0     0.0          0.0
+3        4       0   9 and Younger     0.0         9.0          0.0     0.0          2.0
+4        5      14   9 and Younger     0.0         9.0          1.0     0.0          4.0
+...    ...     ...             ...     ...         ...          ...     ...          ...
+1338  1339      13              13     1.0         8.0          1.0     1.0          0.0
+1339  1340       5              14     1.0         9.0          1.0     1.0          1.0
+1340  1341       8   9 and Younger     0.0         9.0          1.0     1.0          0.0
+1341  1342       2   9 and Younger     0.0         9.0          1.0     1.0          0.0
+1342  1343     105   9 and Younger     0.0        10.0          1.0     1.0          3.0
+
+[1343 rows x 8 columns]
+ncrimes: category
+Age of first crime: category
+Checking number of crimes format: 0        10
+1        13
+2        10
+3         0
+4        14
+       ... 
+1338     13
+1339      5
+1340      8
+1341      2
+1342    105
+Name: ncrimes, Length: 1343, dtype: category
+Categories (353, int64): [0 < 1 < 2 < 3 ... 2939 < 2994 < 3022 < 3493]
+Same thing for other: 0                  11
+1       9 and Younger
+2       9 and Younger
+3       9 and Younger
+4       9 and Younger
+            ...      
+1338               13
+1339               14
+1340    9 and Younger
+1341    9 and Younger
+1342    9 and Younger
+Name: age_first_crime, Length: 1343, dtype: category
+Categories (9, object): ['9 and Younger' < 10 < 11 < 12 ... 14 < 15 < 16 < 17]
+afc: 0       11
+1        9
+2        9
+3        9
+4        9
+        ..
+1338    13
+1339    14
+1340     9
+1341     9
+1342     9
+Name: age_first_crime, Length: 1343, dtype: Int64, Int64
+ncrimes: 0        10
+1        13
+2        10
+3         0
+4        14
+       ... 
+1338     13
+1339      5
+1340      8
+1341      2
+1342    105
+Name: ncrimes, Length: 1343, dtype: int64, int64
+Number of observations: 1276
+Number of variables: 8
+
+ Variable names: 
+['i', 'ncrimes', 'age_first_crime', 'fage12', 'years_educ', 'some_crimes', 'female', 'years_crime']
+
+ Variable Types: 
+i                    int16
+ncrimes              int64
+age_first_crime      Int64
+fage12             float64
+years_educ         float64
+some_crimes        float64
+female             float64
+years_crime        float64
+dtype: object
+ncrimes
+count    1276.000000
+mean      155.231975
+std       376.703267
+min         0.000000
+25%         3.000000
+50%        13.000000
+75%        91.250000
+max      3493.000000
+Name: ncrimes, dtype: float64
+Median:    13.000000
+age_first_crime
+count       1276.0
+mean     10.418495
+std       1.823275
+min            9.0
+25%            9.0
+50%            9.0
+75%           12.0
+max           17.0
+Name: age_first_crime, dtype: Float64
+Median   9.000000
+fage12
+count    1276.000000
+mean        0.273511
+std         0.445936
+min         0.000000
+25%         0.000000
+50%         0.000000
+75%         1.000000
+max         1.000000
+Name: fage12, dtype: float64
+Median:    0.000000
+years_educ
+count    1276.000000
+mean        9.077586
+std         1.303184
+min         6.000000
+25%         8.000000
+50%         9.000000
+75%        10.000000
+max        12.000000
+Name: years_educ, dtype: float64
+Median:    9.000000
+some_crimes
+count    1276.000000
+mean        0.906740
+std         0.290911
+min         0.000000
+25%         1.000000
+50%         1.000000
+75%         1.000000
+max         1.000000
+Name: some_crimes, dtype: float64
+Median:    1.000000
+female
+count    1276.000000
+mean        0.134796
+std         0.341640
+min         0.000000
+25%         0.000000
+50%         0.000000
+75%         0.000000
+max         1.000000
+Name: female, dtype: float64
+Median:    0.000000
+years_crime
+count    1276.000000
+mean        1.237461
+std         1.717967
+min         0.000000
+25%         0.000000
+50%         0.000000
+75%         2.000000
+max         8.000000
+Name: years_crime, dtype: float64
+Median:    0.000000
+                            OLS Regression Results                            
+==============================================================================
+Dep. Variable:                ncrimes   R-squared:                       0.109
+Model:                            OLS   Adj. R-squared:                  0.108
+Method:                 Least Squares   F-statistic:                     70.34
+Date:                Thu, 05 Mar 2026   Prob (F-statistic):           1.31e-16
+Time:                        19:02:00   Log-Likelihood:                -9304.9
+No. Observations:                1276   AIC:                         1.861e+04
+Df Residuals:                    1274   BIC:                         1.862e+04
+Df Model:                           1                                         
+Covariance Type:                  HC1                                         
+===============================================================================
+                  coef    std err          z      P>|z|      [0.025      0.975]
+-------------------------------------------------------------------------------
+const          65.6099      8.630      7.603      0.000      48.696      82.524
+years_crime    72.4242      8.635      8.387      0.000      55.499      89.349
+==============================================================================
+Omnibus:                     1057.335   Durbin-Watson:                   1.968
+Prob(Omnibus):                  0.000   Jarque-Bera (JB):            24304.870
+Skew:                           3.809   Prob(JB):                         0.00
+Kurtosis:                      22.978   Cond. No.                         2.84
+==============================================================================
+
+Notes:
+[1] Standard Errors are heteroscedasticity robust (HC1)
+beta0 and beta1: 
+const          65.609908
+years_crime    72.424166
+dtype: float64
+                            OLS Regression Results                            
+==============================================================================
+Dep. Variable:                ncrimes   R-squared:                       0.109
+Model:                            OLS   Adj. R-squared:                  0.108
+Method:                 Least Squares   F-statistic:                     156.0
+Date:                Thu, 05 Mar 2026   Prob (F-statistic):           7.43e-34
+Time:                        19:02:00   Log-Likelihood:                -9304.9
+No. Observations:                1276   AIC:                         1.861e+04
+Df Residuals:                    1274   BIC:                         1.862e+04
+Df Model:                           1                                         
+Covariance Type:            nonrobust                                         
+===============================================================================
+                  coef    std err          t      P>|t|      [0.025      0.975]
+-------------------------------------------------------------------------------
+const          65.6099     12.274      5.346      0.000      41.531      89.689
+years_crime    72.4242      5.799     12.490      0.000      61.049      83.800
+==============================================================================
+Omnibus:                     1057.335   Durbin-Watson:                   1.968
+Prob(Omnibus):                  0.000   Jarque-Bera (JB):            24304.870
+Skew:                           3.809   Prob(JB):                         0.00
+Kurtosis:                      22.978   Cond. No.                         2.84
+==============================================================================
+
+Notes:
+[1] Standard Errors assume that the covariance matrix of the errors is correctly specified.
+beta0 and beta1: 
+const          65.609908
+years_crime    72.424166
+dtype: float64
+Homoskedastic: t = (72.4242 - 55) / 5.7985 = 3.0049
+Robust: t = (72.4242 - 55) / 8.6354 = 2.0178
+
+Critical value at 5% significance (two-tailed): ±1.96
+Homoskedastic: |3.0049| > 1.96 → Reject H0
+Robust: |2.0178| > 1.96 → Reject H0
